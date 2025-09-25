@@ -1,0 +1,14 @@
+config.py stores all important variables being used in other scripts.
+
+GIP_Generator.py is a seperate script used to generate a .txt file of a set of geometric independent
+poses, which is saved as 'GIP_[number of poses].txt'.
+
+variation_metrics_mp.py computes quality grid for a given phantom and saves two files: .jpg of a heat map representing the quality grid and .npy a binary file which stores the values on the grid.
+
+pose_optimization.py is a main optimization script which proceeds all of the optimization steps presented in the Thesis, it uses utils_pose_optimization.py to call necessary functions.
+
+write_trajectory.py converts generated poses to a .xml file which can be read by FLUX.
+
+mesh_reko.py runs the segmentation process of a reconstructed object. It uses utils_mesh_reko.py to call its help functions.
+
+rotate_on_grid.py is a seperate approach to rotate poses on the quality grid without computing the whole grid beforehand. It rotates the poses on the grid and computes the results simultanuousely 
